@@ -56,3 +56,8 @@
 - Added the 13 November 2026 oral presentation and proceedings contribution at the 55. Geomechanik-Kolloquium to Latest news and a separate conference section.
 - Title and authors follow the user-provided final printed programme; the official event page confirms the event and date. Proceedings inclusion was confirmed by the author. No unverified page numbers, ISBN or DOI are supplied.
 - The 16 representative journal citations and their combined export remain separate; the conference entry has its own citation and BibTeX download.
+
+## New journal article (16 November 2026)
+
+- Added the grain geometric anisotropy paper (DOI 10.1016/j.ijrmms.2026.106793) to News and the top of the representative publication list. Publisher metadata and Crossref agree on the title and January 2027 issue; Crossref provides the author order, volume 209 and article number 106793.
+- The publication list, year filter and citation exports now contain 17 journal papers. The new paper uses the formal 2027 citation year; its News entry is dated November 2026. Existing paper anchors are retained.

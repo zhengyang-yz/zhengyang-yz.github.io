@@ -1,5 +1,86 @@
 [
   {
+    "id": "paper-17",
+    "title": "Grain geometric anisotropy controls shear failure and microseismicity in crystalline rocks",
+    "year": 2027,
+    "display_authors": "Yang, Z., Konietzky, H., Tao, M., Luo, Q., Gong, Y. (2027).",
+    "display_journal": "International Journal of Rock Mechanics and Mining Sciences, 209, 106793.",
+    "doi": "10.1016/j.ijrmms.2026.106793",
+    "journal": "International Journal of Rock Mechanics and Mining Sciences",
+    "volume": "209",
+    "issue": "",
+    "pages": "106793",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0726-563X",
+        "authenticated-orcid": false,
+        "given": "Zheng",
+        "family": "Yang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Heinz",
+        "family": "Konietzky",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ming",
+        "family": "Tao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Qiaomu",
+        "family": "Luo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yifei",
+        "family": "Gong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "source": "https://api.crossref.org/works/10.1016/j.ijrmms.2026.106793",
+    "publisher_source": "https://api.elsevier.com/content/article/pii/S1365160926003989?httpAccept=text/xml",
+    "match": 1.0,
+    "bibtex": "@article{Yang2027Paper17,\n  author = {Yang, Zheng and Konietzky, Heinz and Tao, Ming and Luo, Qiaomu and Gong, Yifei},\n  title = {{Grain geometric anisotropy controls shear failure and microseismicity in crystalline rocks}},\n  journal = {International Journal of Rock Mechanics and Mining Sciences},\n  year = {2027},\n  volume = {209},\n  pages = {106793},\n  doi = {10.1016/j.ijrmms.2026.106793},\n  url = {https://doi.org/10.1016/j.ijrmms.2026.106793},\n}\n",
+    "citation": "Yang, Z., Konietzky, H., Tao, M., Luo, Q., Gong, Y. (2027). Grain geometric anisotropy controls shear failure and microseismicity in crystalline rocks. International Journal of Rock Mechanics and Mining Sciences, 209, 106793. https://doi.org/10.1016/j.ijrmms.2026.106793"
+  },
+  {
     "id": "paper-1",
     "title": "Cutting performance and fragmentation behavior of rock under confining stress: role of heterogeneity",
     "year": 2026,
