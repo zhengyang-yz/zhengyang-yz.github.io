@@ -53,7 +53,7 @@
 
 ## Conference contribution (14 November 2026)
 
-- Added the 13 November 2026 oral presentation and proceedings contribution at the 55. Geomechanik-Kolloquium to Latest news and a separate conference section.
+- Added the 13 November 2026 invited talk and proceedings contribution at the 55. Geomechanik-Kolloquium to Latest news and a separate conference section.
 - Title and authors follow the user-provided final printed programme; the official event page confirms the event and date. Proceedings inclusion was confirmed by the author. No unverified page numbers, ISBN or DOI are supplied.
 - The 16 representative journal citations and their combined export remain separate; the conference entry has its own citation and BibTeX download.
 
