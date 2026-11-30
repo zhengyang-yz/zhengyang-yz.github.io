@@ -152,3 +152,4 @@
 .conference-note{margin-top:12px;font-size:14px;color:var(--muted)}
 .site-footer nav{flex-wrap:wrap}
 @media(max-width:760px){.conference-entry h3{font-size:23px}.conference-meta{line-height:1.6}}
+.research-intro{font-size:14px;line-height:1.7;color:var(--muted);margin-top:14px}
